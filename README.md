@@ -19,3 +19,4 @@ A Node.js + Express + MongoDB CRUD API for managing a reading list across three 
 - **Local Guardrails:** Husky + Commitlint enforce Conventional Commits.
 - **GitHub Ruleset:** `main` requires Pull Requests, up-to-date branches, and passing `quality` and `build-and-test` CI checks.
 - **Automated Releases:** Managed with Renovate and semantic-release.
+- **API Version:** v2.0.0
