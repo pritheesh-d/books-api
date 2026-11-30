@@ -4,22 +4,25 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "prepare": "husky",
-  "staging": "node --env-file=.env.staging src/app.js",
-  "preprod": "node --env-file=.env.preprod src/app.js",
-  "prod": "node --env-file=.env.prod src/app.js"
+    "prepare": "husky",
+    "staging": "node --env-file=.env.staging src/app.js",
+    "preprod": "node --env-file=.env.preprod src/app.js",
+    "prod": "node --env-file=.env.prod src/app.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "express": "^5.3.0",
+    "express": "4.18.2",
     "mongoose": "^9.12.3"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "husky": "^9.1.7"
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/git": "^11.0.1",
+    "husky": "^9.1.7",
+    "semantic-release": "^25.0.9"
   }
 }
