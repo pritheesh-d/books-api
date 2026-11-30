@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/pritheesh-d/books-api/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+
+### Features
+
+* upgrade api to v2 format ([3819b5d](https://github.com/pritheesh-d/books-api/commit/3819b5dae79b58fa0936f568a2d6314d2b741c91))
+
+
+### BREAKING CHANGES
+
+* updated API contract to v2
+
 # [1.1.0](https://github.com/pritheesh-d/books-api/compare/v1.0.1...v1.1.0) (2026-11-30)
 
 
