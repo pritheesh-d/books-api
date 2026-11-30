@@ -18,3 +18,4 @@ A Node.js + Express + MongoDB CRUD API for managing a reading list across three 
 - **Git Flow:** Features branch from `develop`, merge via PR, and release to `main` via `release/1.0.0`.
 - **Local Guardrails:** Husky + Commitlint enforce Conventional Commits.
 - **GitHub Ruleset:** `main` requires Pull Requests, up-to-date branches, and passing `quality` and `build-and-test` CI checks.
+- **Automated Releases:** Managed with Renovate and semantic-release.
